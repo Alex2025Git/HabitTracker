@@ -24,7 +24,6 @@
   
   - Приложения:
   - [habits](habits)
-  - [telegram](telegram)
   - [users](users)
 
 - [requirements.txt](requirements.txt)
